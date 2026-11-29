@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>R219 / R229: Genau eine elektronische Adresse (EndpointID)</title>
-<meta name="description" content="R219/R229 sind neu in Peppol BIS (ab 24.02.2027): Käufer und Verkäufer brauchen genau eine EndpointID. Oft zusammen mit R010/R020. So beheben Sie es.">
+<title>PEPPOL-EN16931-R219 / R229: genau eine EndpointID</title>
+<meta name="description" content="PEPPOL-EN16931-R219/R229, neu in Peppol BIS (ab 24.02.2027): Käufer und Verkäufer brauchen genau eine EndpointID. Oft zusammen mit R010/R020.">
 <link rel="canonical" href="https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/peppol-r219-r229/">
 <link rel="icon" href="data:,">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "E-Rechnung prüfen", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/"}, {"@type": "ListItem", "position": 2, "name": "R219 / R229", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/peppol-r219-r229/"}]}</script>

@@ -1,7 +1,7 @@
 slug: peppol-r260
 nav: R260
-title: R260: Zahlungsbedingungen brauchen genau ein cbc:Note
-description: R260 (Peppol BIS, ab 24.02.2027): PaymentTerms braucht genau ein cbc:Note. Mehrere Zeilen und Skonto gehören in dasselbe Element.
+title: PEPPOL-EN16931-R260: genau ein cbc:Note in PaymentTerms
+description: PEPPOL-EN16931-R260 (Peppol BIS, ab 24.02.2027): PaymentTerms braucht genau ein cbc:Note. Mehrere Zeilen und Skonto gehören in dasselbe Element.
 h1: PEPPOL-EN16931-R260: Zahlungsbedingungen brauchen genau ein cbc:Note
 meldung: [PEPPOL-EN16931-R260]-ubl-invoice:Invoice/cac:PaymentTerms MUST contain exactly one cbc:Note.
 detects: link-only

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>R230 / DE-R-T02: Link zum Anhang (BT-124) fehlt oder falsch</title>
-<meta name="description" content="R230/DE-R-T02: Ein externer Anhang braucht genau eine URI; bei Rechnungen zwischen deutschen Firmen eine absolute URL wie https://…">
+<title>PEPPOL-EN16931-R230 / DE-R-T02: Link zum Anhang (BT-124)</title>
+<meta name="description" content="PEPPOL-EN16931-R230 und DE-R-T02: Ein externer Anhang braucht genau eine URI; zwischen deutschen Firmen eine absolute URL wie https://…">
 <link rel="canonical" href="https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/peppol-r230-de-r-t02/">
 <link rel="icon" href="data:,">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "E-Rechnung prüfen", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/"}, {"@type": "ListItem", "position": 2, "name": "R230 / DE-R-T02", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/peppol-r230-de-r-t02/"}]}</script>

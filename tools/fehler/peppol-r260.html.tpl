@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>R260: Zahlungsbedingungen brauchen genau ein cbc:Note</title>
-<meta name="description" content="R260 (Peppol BIS, ab 24.02.2027): PaymentTerms braucht genau ein cbc:Note. Mehrere Zeilen und Skonto gehören in dasselbe Element.">
+<title>PEPPOL-EN16931-R260: genau ein cbc:Note in PaymentTerms</title>
+<meta name="description" content="PEPPOL-EN16931-R260 (Peppol BIS, ab 24.02.2027): PaymentTerms braucht genau ein cbc:Note. Mehrere Zeilen und Skonto gehören in dasselbe Element.">
 <link rel="canonical" href="https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/peppol-r260/">
 <link rel="icon" href="data:,">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "E-Rechnung prüfen", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/"}, {"@type": "ListItem", "position": 2, "name": "R260", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/peppol-r260/"}]}</script>

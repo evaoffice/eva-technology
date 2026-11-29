@@ -1,7 +1,7 @@
 slug: peppol-r230-de-r-t02
 nav: R230 / DE-R-T02
-title: R230 / DE-R-T02: Link zum Anhang (BT-124) fehlt oder falsch
-description: R230/DE-R-T02: Ein externer Anhang braucht genau eine URI; bei Rechnungen zwischen deutschen Firmen eine absolute URL wie https://…
+title: PEPPOL-EN16931-R230 / DE-R-T02: Link zum Anhang (BT-124)
+description: PEPPOL-EN16931-R230 und DE-R-T02: Ein externer Anhang braucht genau eine URI; zwischen deutschen Firmen eine absolute URL wie https://…
 h1: PEPPOL-EN16931-R230 / DE-R-T02: Link zum Anhang (BT-124) fehlt oder falsch
 meldung: [PEPPOL-EN16931-R230]-ubl-invoice:Invoice/cac:AdditionalDocumentReference/cac:Attachment/cac:ExternalReference MUST contain exactly one cbc:URI. · [DE-R-T02]-If both supplier and customer are located in Germany, BT-124 "External document location" MUST contain an absolute URL with valid scheme.
 detects: link-only
