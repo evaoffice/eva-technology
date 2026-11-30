@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PEPPOL-EN16931-R231: Nachlass ohne genau eine Steuerkategorie</title>
+<title>PEPPOL-EN16931-R231: Nachlass/Zuschlag ohne Steuerkategorie</title>
 <meta name="description" content="PEPPOL-EN16931-R231 (Peppol BIS, ab 24.02.2027): Jeder Nachlass oder Zuschlag auf Belegebene braucht genau eine Steuerkategorie. Ursachen und Lösung.">
 <link rel="canonical" href="https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/peppol-r231/">
 <link rel="icon" href="data:,">

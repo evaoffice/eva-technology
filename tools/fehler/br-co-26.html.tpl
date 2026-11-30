@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BR-CO-26: Verkäuferkennung fehlt – Steuernummer reicht nicht</title>
-<meta name="description" content="Fehlercode BR-CO-26: Die XRechnung braucht USt-IdNr. (BT-31), Kennung (BT-29) oder Registernummer (BT-30). Warum die Steuernummer allein nicht genügt.">
+<title>BR-CO-26: Verkäuferkennung fehlt (BT-29, BT-30, BT-31)</title>
+<meta name="description" content="BR-CO-26 in der XRechnung: Es fehlt USt-IdNr. (BT-31), Kennung (BT-29) oder Registernummer (BT-30). Warum die Steuernummer nicht reicht.">
 <link rel="canonical" href="https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/br-co-26/">
 <link rel="icon" href="data:,">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "E-Rechnung prüfen", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/"}, {"@type": "ListItem", "position": 2, "name": "BR-CO-26", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/br-co-26/"}]}</script>

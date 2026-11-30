@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BR-DE-15: Käuferreferenz (BT-10) fehlt – was eintragen?</title>
+<title>BR-DE-15: Käuferreferenz BT-10 fehlt – Leitweg-ID eintragen</title>
 <meta name="description" content="Fehler BR-DE-15 in der XRechnung: Die Käuferreferenz (BT-10) fehlt. Was Behörden (Leitweg-ID) und Firmen dort erwarten und wie Sie das Feld füllen.">
 <link rel="canonical" href="https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/br-de-15/">
 <link rel="icon" href="data:,">

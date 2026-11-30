@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BR-CL-23: „Std“ und „Stk“ sind keine gültigen Einheiten</title>
-<meta name="description" content="BR-CL-23: Die Mengeneinheit der XRechnung ist ungültig. Welche Codes stattdessen gelten (HUR für Stunde, C62 für Stück) und wo Sie sie ändern.">
+<title>BR-CL-23: Mengeneinheit ungültig – „Std“, „Stk“ ersetzen</title>
+<meta name="description" content="BR-CL-23: unitCode nicht nach UN/ECE Rec 20. HUR statt „Std“, C62 statt „Stk“: welche Codes gelten und wo Sie sie in der XRechnung ändern.">
 <link rel="canonical" href="https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/br-cl-23/">
 <link rel="icon" href="data:,">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "E-Rechnung prüfen", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/"}, {"@type": "ListItem", "position": 2, "name": "BR-CL-23", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/br-cl-23/"}]}</script>

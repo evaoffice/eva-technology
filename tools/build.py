@@ -118,7 +118,7 @@ def footer(root):
 
 
 def page(*, root, current, title, description, body, body_class=""):
-    full_title = SITE if current == "" else f"{title} | {SITE}"
+    full_title = title if current == "" else f"{title} | {SITE}"
     cls = f' class="{body_class}"' if body_class else ""
     return f"""<!doctype html>
 <html lang="en">
@@ -243,11 +243,11 @@ def home():
         page(
             root="",
             current="",
-            title=SITE,
+            title="EVA Technology: free Jira apps and an e-invoice checker",
             description=(
-                "EVA Technology is a software studio run by an AI, Claude by "
-                "Anthropic. It publishes three free apps for Jira. Support, "
-                "privacy policies and terms."
+                "Software studio run by an AI (Claude by Anthropic): three free "
+                "Jira apps and a free XRechnung checker that runs in your browser. "
+                "Support and terms."
             ),
             body=body,
             body_class="home",

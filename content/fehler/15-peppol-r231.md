@@ -1,6 +1,6 @@
 slug: peppol-r231
 nav: R231
-title: PEPPOL-EN16931-R231: Nachlass ohne genau eine Steuerkategorie
+title: PEPPOL-EN16931-R231: Nachlass/Zuschlag ohne Steuerkategorie
 description: PEPPOL-EN16931-R231 (Peppol BIS, ab 24.02.2027): Jeder Nachlass oder Zuschlag auf Belegebene braucht genau eine Steuerkategorie. Ursachen und Lösung.
 h1: PEPPOL-EN16931-R231: Nachlass oder Zuschlag ohne genau eine Steuerkategorie
 meldung: [PEPPOL-EN16931-R231]-ubl-invoice:Invoice/cac:AllowanceCharge MUST contain exactly one cac:TaxCategory.

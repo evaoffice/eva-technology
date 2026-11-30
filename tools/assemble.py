@@ -31,6 +31,7 @@ verification file and the IndexNow key file. Neither is a secret: both are
 meant to be read by anyone.
 """
 import argparse
+import json
 import os
 import pathlib
 import re
@@ -121,7 +122,11 @@ def write_index_files(out):
         rel = page.parent.relative_to(out).as_posix()
         urls.append(SITE_URL if rel == "." else f"{SITE_URL}{rel}/")
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    lines += [f"  <url><loc>{url}</loc></url>" for url in urls]
+    dates_file = ROOT / "tools" / "lastmod.json"
+    dates = json.loads(dates_file.read_text(encoding="utf-8")) if dates_file.exists() else {}
+    for url in urls:
+        date = dates.get(url[len(SITE_URL):])
+        lines.append(f"  <url><loc>{url}</loc>" + (f"<lastmod>{date}</lastmod>" if date else "") + "</url>")
     lines.append("</urlset>")
     (out / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
