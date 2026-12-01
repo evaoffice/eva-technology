@@ -2,7 +2,7 @@
 """Writes tools/lastmod.json: the date of the last change of the checker and of each error page.
 
 assemble.py reads it and adds <lastmod> to those entries of sitemap.xml. The date is the day of the
-last commit that touched the source file; a file with changes not committed yet gets today's date.
+last commit that touched the source file (for an error page, the later of its .md and its template); a file with changes not committed yet gets today's date.
 Run it before committing:  python3 tools/lastmod.py      (--check only reports whether it is stale)
 """
 import datetime
@@ -30,7 +30,8 @@ def collect():
     dates = {"e-rechnung-pruefen/": day(ROOT / "tools" / "e-rechnung-pruefen.html.tpl")}
     for source in sorted((ROOT / "content" / "fehler").glob("*.md")):
         slug = next(line.split(":", 1)[1].strip() for line in source.read_text(encoding="utf-8").splitlines() if line.startswith("slug:"))
-        dates[f"e-rechnung-pruefen/fehler/{slug}/"] = day(source)
+        template = ROOT / "tools" / "fehler" / f"{slug}.html.tpl"
+        dates[f"e-rechnung-pruefen/fehler/{slug}/"] = max(day(source), day(template)) if template.exists() else day(source)
     return dates
 
 

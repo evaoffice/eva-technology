@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PEPPOL-EN16931-R020 / R010: elektronische Adresse fehlt</title>
-<meta name="description" content="PEPPOL-EN16931-R010 oder R020: Käufer- oder Verkäufer-Adresse (BT-49/BT-34) fehlt. Welches Schema (z. B. 0204, EM) gilt und wie Sie das Feld füllen.">
+<meta name="description" content="PEPPOL-EN16931-R020 oder R010: Käufer- oder Verkäufer-Adresse (BT-49/BT-34) fehlt. Welches Schema (z. B. 0204, EM) gilt und wie Sie das Feld füllen.">
 <link rel="canonical" href="https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/peppol-r020-r010/">
 <link rel="icon" href="data:,">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "E-Rechnung prüfen", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/"}, {"@type": "ListItem", "position": 2, "name": "R020 / R010", "item": "https://evaoffice.github.io/eva-technology/e-rechnung-pruefen/fehler/peppol-r020-r010/"}]}</script>
