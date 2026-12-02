@@ -129,6 +129,9 @@ def write_index_files(out):
         lines.append(f"  <url><loc>{url}</loc>" + (f"<lastmod>{date}</lastmod>" if date else "") + "</url>")
     lines.append("</urlset>")
     (out / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    # Same list under a second name: Search Console has not been able to fetch sitemap.xml on this
+    # GitHub Pages site since 25/11, and a fresh file name is the one thing left to try.
+    (out / "sitemap-2.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
     return urls
 
